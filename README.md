@@ -1,7 +1,9 @@
-# 👋 Luca Mitchell
-Second year Computer Science student at University of Exeter, UK.
-Based in Gloucestershire, UK.
-Seeking industrial placement for 2027/28 academic year.
+# 👋 Hello, I'm Luca Mitchell
+
+## 👨‍💻 About me
+- Second year Computer Science student at University of Exeter, UK.
+- Based in Gloucestershire, UK.
+- Seeking industrial placement for 2027/28 academic year.
 
 ## 💻 My skillset
 - **Programming:** Python, Java, JavaScript, Haskell, learning C++

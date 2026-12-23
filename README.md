@@ -14,5 +14,5 @@
 I want to design and build software that supports important decisions with real world impact, ideally guided by data science to ensure evidence-based solutions.
 
 ## ☎️ Get in touch
-LinkedIn: [linkedin.com/in/lucajmitchell](https://www.linkedin.com/in/lucajmitchell)
-Email: [lucajmitchell@gmail.com](mailto:lucajmitchell@gmail.com)
+- LinkedIn: [linkedin.com/in/lucajmitchell](https://www.linkedin.com/in/lucajmitchell)
+- Email: [lucajmitchell@gmail.com](mailto:lucajmitchell@gmail.com)

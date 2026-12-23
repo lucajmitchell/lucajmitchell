@@ -11,7 +11,7 @@
 - **Web:** HTML, CSS, Flask
 
 ## 👀 What I'm looking for
-I want to design and build software that supports important decisions with real world impact, ideally guided by data science to ensure evidence-based solutions.
+I want to design and build software that supports and implements important decisions with real world impact, ideally guided by data science to ensure evidence-based solutions.
 
 ## ☎️ Get in touch
 - LinkedIn: [linkedin.com/in/lucajmitchell](https://www.linkedin.com/in/lucajmitchell)
